@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    take a number n as input from user.create an array of numbers from 1 to n 
+    use the reduce method to calculate sum of all numbers in the array
+    use the reduce method to calculate product of all numbers in array.
+</head>
+<body>
+    <script>
+        let n = prompt("enter a number:");
+        let arr = [];
+        for (let i = 1; i<n; i++){
+            arr[i - 1] = i;
+
+        }
+        console.log(arr);
+        let arr.reduce((res,curr) => {
+            return res +curr;
+        })
+
+    </script>
+</body>
+</html>
